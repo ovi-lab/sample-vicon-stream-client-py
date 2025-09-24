@@ -1,0 +1,1 @@
+This is an example implementation of getting data using https://github.com/ovi-lab/vicon-nexus-unity-stream-py. This is a vibe coded version of vicon-nexus-unity-stream's (https://github.com/ovi-lab/vicon-nexus-unity-stream) SubjectDataManger
